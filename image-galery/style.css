@@ -1,7 +1,67 @@
+:root {
+    --main-color: rgb(124, 231, 42);;
+    --background-color: rgb(40, 35, 42);
+    --footer-background-color: rgb(76, 75, 77);
+    --footer-color: rgb(0, 0, 0);
+}
 * {
     background-color: var(--background-color);
     color: var(--main-color);
     font-size: 24px;
     margin: 0;
     padding: 0;
+}
+html, body {
+    height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.main-container {
+    flex: 1 0 auto; /* flex-grow / flex-shrink / flex-basis - footer to bottom */
+}
+/* FOOTER */
+.footer-container {
+    display: flex;
+    flex: 0 0 auto; /* flex-grow / flex-shrink / flex-basis - footer to bottom */
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 2%;
+    background-color: var(--footer-background-color);
+
+}
+footer p {
+    font-size: 0.5em;
+    background-color: var(--footer-background-color);
+    color: var(--background-color);
+}
+.link-github {
+    font-size: 0.5em;
+    text-decoration: none;
+    background-color: var(--footer-background-color);
+    color: var(--background-color);
+    font-weight: bold;
+    transition: 0.6s;
+}
+.link-github:hover {
+    cursor: pointer;
+    transition: 1s;
+    color: var(--footer-color);
+}
+.link-rss {
+    background-color: var(--footer-background-color);
+    width: 2em;
+}
+.svg {
+    fill: var(--background-color);
+    background-color: var(--footer-background-color);
+    transition: 0.6s;
+}
+.svg:hover {
+    cursor: pointer;
+    fill: var(--footer-color);
+    transition: 1s;
 }
