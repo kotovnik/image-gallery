@@ -19,9 +19,49 @@ body {
     flex-direction: column;
     height: 100%;
 }
+/* HEADER */
+.header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 2% 1%;
+    background-color: var(--background-color);
+}
+.header-logo-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-logo-link {
+    display: flex;
+    align-content: center;
+    margin-right: 5px;
+}
+.logo {
+    fill: #7ce72a;
+    transition: 0.5s;
+}
+.logo:hover {
+    cursor: pointer;
+    transition: 0.5s;
+    fill: #3BAE00;
+}
+h1 {
+    font-size: 0.5em;
+}
+/* LINER */
+.liner {
+    height: 1px;
+    margin: 0.5% 2%;
+    background-color: var(--main-color);
+}
+/* MAIN */
 .main-container {
     flex: 1 0 auto; /* flex-grow / flex-shrink / flex-basis - footer to bottom */
 }
+
 /* FOOTER */
 .footer-container {
     display: flex;
@@ -39,7 +79,7 @@ footer p {
     color: var(--background-color);
 }
 .link-github {
-    font-size: 0.5em;
+    font-size: 0.3em;
     text-decoration: none;
     background-color: var(--footer-background-color);
     color: var(--background-color);
