@@ -53,14 +53,24 @@ h1 {
 }
 
 /* FORM */
-form {
+.form-search {
+    width: 50%;
+    margin-right: 30px;
     border-radius: 10px;
     border: #fff solid 2px;
+    transition: 0.3s;
+}
+.form-search:hover {
+    transition: 0.3s;
+    box-shadow: 0 0 5px #7ce72a;
 }
 .input-search {
+    width: 100%;
     padding: 5px 10px 5px;
     border-radius: 10px;
-    border: red solid 0px;
+    outline: none;
+    border: 0;
+    font-size: 1em;
 }
 
 /* LINER */
