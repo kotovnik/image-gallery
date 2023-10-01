@@ -51,12 +51,25 @@ body {
 h1 {
     font-size: 0.5em;
 }
+
+/* FORM */
+form {
+    border-radius: 10px;
+    border: #fff solid 2px;
+}
+.input-search {
+    padding: 5px 10px 5px;
+    border-radius: 10px;
+    border: red solid 0px;
+}
+
 /* LINER */
 .liner {
     height: 1px;
     margin: 0.5% 2%;
     background-color: var(--main-color);
 }
+
 /* MAIN */
 .main-container {
     flex: 1 0 auto; /* flex-grow / flex-shrink / flex-basis - footer to bottom */
